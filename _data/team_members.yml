@@ -10,15 +10,13 @@
 
 - name: Bruce McLaren (PI)
   photo: bruce-mclaren.jpg
-  info: Head of the McLearn Lab, Faculty at CMU since 2003
+  info: Director of the McLearn Lab, Faculty at CMU since 2003
   site: https://cs.cmu.edu/~bmclaren
   number_educ: 4
   education1: PhD. in Intelligent Systems, University of Pittsburgh
   education2: M.S. in Intelligent Systems, University of Pittsburgh
   education3: M.S. in Computer Science, University of Pittsburgh
   education4: B.S. in Computer Science, Millersville University 
-
-
 
 - name: Aditi Haiman
   photo: aditi-haiman.jpg
